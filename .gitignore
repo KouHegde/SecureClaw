@@ -1,0 +1,31 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+/backend/build/
+/backend/.gradle/
+/frontend/dist/
+/frontend/dist-electron/
+/frontend/release/
+/frontend/out/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Env vars
+.env
+.env.local
